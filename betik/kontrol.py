@@ -221,13 +221,12 @@ def simulate_pid(
     out.attrs["touchdown_speed_m_s"] = touchdown_speed
     return out
 
-
 def analytical_step_response(t: np.ndarray, z_ref: float, omega_n: float, zeta: float) -> np.ndarray:
     """Doygunluksuz ikinci mertebe sistemin (Ki=0, m_est=m) kapali form cozumunu dondurur."""
     if zeta < 1.0 - 1e-12:
         wd = omega_n * np.sqrt(1.0 - zeta ** 2)
         env = np.exp(-zeta * omega_n * t)
-        return z_ref * (1.0 - env * (np.cos(wd * t) + (zeta * omega_n / wd) * np.sin(wd * t)))
+        return z_ref * (1.0 - env * (np.cos(wd * t) + (zeta / np.sqrt(1.0 - zeta ** 2)) * np.sin(wd * t)))
     if abs(zeta - 1.0) <= 1e-12:
         return z_ref * (1.0 - (1.0 + omega_n * t) * np.exp(-omega_n * t))
     s = np.sqrt(zeta ** 2 - 1.0)
