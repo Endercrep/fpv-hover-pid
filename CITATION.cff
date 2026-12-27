@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "fpv-hover-pid: 1D Vertical Hover and Descent PID Simulator"
+message: "If you use this repository, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Bal"
+    given-names: "Sunguralp"
+repository-code: "https://github.com/Endercrep/fpv-hover-pid"
+version: "1.0.0"
+license: "MIT"
