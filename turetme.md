@@ -1,6 +1,6 @@
 # 1B Dikey Hover ve İniş PID Modeli — Matematiksel Türetme
 
-Bu belge, `fpv-hover-pid` deposunun `v1.0.0` sürümünde kullanılan fiziksel hareket denklemlerini, PID kontrol yasasını, analitik katsayı türetmesini ve sayısal çözüm adımlarını içerir. Tüm hesaplar SI birimlerinde (`kg`, `m`, `s`, `N`) yapılır; gaz yüzdesi ve kütle gösterimlerinde pratik birimlere dönüştürülür.
+Bu belge, önceki çalışmam olan `fpv-hover-pid` deposunun `v1.0.0` sürümünde kullanılan fiziksel hareket denklemlerini, PID kontrol yasasını, analitik katsayı türetmesini ve sayısal çözüm adımlarını içerir. Tüm hesaplar SI birimlerinde (`kg`, `m`, `s`, `N`) yapılır; gaz yüzdesi ve kütle gösterimlerinde pratik birimlere dönüştürülür.
 
 ---
 
