@@ -40,8 +40,8 @@ def main() -> None:
         )
         ana = analytical_step_response(t_step, z_hover, omega_n, float(zeta))
         max_err = float(np.max(np.abs(sim["z_m"].to_numpy() - ana)))
-tol_m = 0.02 if float(cfg["simulation"]["dt_s"]) >= 0.005 else 1e-3
-assert max_err < tol_m, f"Analitik hata beklenenden buyuk (zeta={zeta}): {max_err}"
+        tol_m = 0.02 if float(cfg["simulation"]["dt_s"]) >= 0.005 else 1e-3
+        assert max_err < tol_m, f"Analitik hata beklenenden buyuk (zeta={zeta}): {max_err}"
         print(f"zeta={zeta:.1f} | Kp={gains.kp:.2f} | Kd={gains.kd:.2f} | max_RK4_vs_analitik={max_err:.3e} m")
 
     print("\n=== 2. NOMINAL HOVER + RAMPA INIS SENARYOSU ===")
