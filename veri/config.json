@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "project": "fpv-hover-pid",
+    "version": "1.0.0",
+    "reference_repo": "Endercrep/fpv-flight-calc",
+    "motor_model": "T-MOTOR VELOX V2207 V3 1950KV",
+    "propeller_model": "T-MOTOR T5143S-3 (5.1x4.3x3)",
+    "bench_voltage_range_v": "23.4-24.0"
+  },
+  "physics": {
+    "g_m_s2": 9.81,
+    "drag_coeff_area_m2": 0.0,
+    "motor_tau_s": 0.0
+  },
+  "drone": {
+    "motor_count": 4,
+    "auw_nominal_kg": 0.65,
+    "auw_sweep_min_kg": 0.50,
+    "auw_sweep_max_kg": 0.95
+  },
+  "motor_limits": {
+    "min_measured_throttle_pct": 20.0,
+    "min_measured_thrust_per_motor_g": 224.2,
+    "max_thrust_per_motor_g": 1572.5
+  },
+  "simulation": {
+    "dt_s": 0.005,
+    "integrator": "rk4"
+  },
+  "profile": {
+    "hover_alt_m": 5.0,
+    "hover_end_s": 8.0,
+    "descent_speed_m_s": 1.0,
+    "t_end_s": 16.0,
+    "use_ramp_velocity_ff": true
+  },
+  "controller": {
+    "omega_n_rad_s": 2.0,
+    "zeta_cases": [0.5, 1.0, 1.5],
+    "ki_nominal": 1.0,
+    "anti_windup_method": "clamping"
+  },
+  "scenarios": {
+    "mass_mismatch": {
+      "true_mass_kg": 0.85,
+      "est_mass_kg": 0.65,
+      "ki_with_integral": 1.0
+    },
+    "windup_demo": {
+      "target_alt_m": 10.0,
+      "t_end_s": 12.0,
+      "true_mass_kg": 0.85,
+      "est_mass_kg": 0.65,
+      "omega_n_rad_s": 3.5,
+      "zeta": 1.0,
+      "ki": 4.0
+    }
+  }
+}
