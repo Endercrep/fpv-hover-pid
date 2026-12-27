@@ -29,6 +29,10 @@ Dört motorlu bir FPV dronun dikey (`z`) ekseninde hedef irtifaya (hover) ve kon
 - Motor-pervane itki sınırları ve baz kütle bağlamı için [`Endercrep/fpv-flight-calc`](https://github.com/Endercrep/fpv-flight-calc) (`v1.0.0`, T-Motor VELOX V2207 V3 1950KV + T5143S-3) referans alınmıştır.
 - Bağımsız çalışmadır, hakem denetiminden geçmemiştir.
 
+## Not
+
+Çalışmada Github sayfası ve doküman düzenlemesi için yapay zekadan destek alınmıştır
+
 ## Çalıştırma
 
 ```cmd
