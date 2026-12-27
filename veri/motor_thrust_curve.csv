@@ -1,0 +1,6 @@
+throttle_pct,voltage_v,current_a,rpm,thrust_g,power_w,efficiency_g_per_w //fpvflight çalışmamdaki veri üzerine kuruyorum şuanlık kaynak düzenlemesini unutma!!
+20,24.0,2.7,13095.6,224.2,65.7,3.41
+40,23.9,8.6,19649.8,530.6,204.6,2.59
+60,23.8,15.0,23946.6,802.9,357.8,2.24
+80,23.7,23.9,28481.8,1141.7,566.3,2.02
+100,23.4,39.9,33632.9,1572.5,934.5,1.68
